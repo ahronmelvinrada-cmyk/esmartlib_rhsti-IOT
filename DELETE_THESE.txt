@@ -1,0 +1,11 @@
+Delete these files from your esmartlib_rhsti folder (leftovers that conflict):
+
+  api\scan_feedback.php     (not needed; pages already get feedback from scan_events)
+  api\latest_scan.php       (not needed)
+  api\latest_scan.json      (only exists if you tested scan_feedback.php)
+  Device scan.php           (old LCD/Wi-Fi endpoint; its key LIB-STATION-01 is guessable
+                             and it can record attendance and borrowing)
+
+(No new deletions in this version. New files: scan-sound.js, scan-tx.js, api/scan_feed.php.)
+(v3: added api/scan_mode.php and scan-mode.js for auto-mode.)
+(v4: bridge shows auto-mode errors, ESMARTLIB_AUTOMODE=0 switch, never exits on a bad line.)

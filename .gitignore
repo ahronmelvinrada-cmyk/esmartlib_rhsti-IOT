@@ -1,0 +1,10 @@
+/hosting-config.php
+
+# Private Semaphore credentials
+sms_config.php
+email_config.php
+vendor/
+
+# Scanner secret + leftover feedback file
+scan-device-key.php
+api/latest_scan.json
